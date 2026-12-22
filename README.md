@@ -1,4 +1,4 @@
-# Hi, I'm María José Guevara 👋
+# Hi, I'm María José Guevara
 
 Electrical Engineering student at the **University of Costa Rica (UCR)**, specializing in **Computer Systems and Networks**.
 
@@ -9,7 +9,6 @@ Interested in **computer engineering, digital design, embedded systems, and hard
 ## Experience Highlights
 
 - **University of Costa Rica** – *Teaching Assistant, Signals and Systems I (IE0247)* (2026)
-- **Hewlett Packard Enterprise (HPE)** – *Technical Intern*
 
 ---
 
